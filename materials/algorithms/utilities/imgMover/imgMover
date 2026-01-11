@@ -1,0 +1,106 @@
+import pygame
+import os
+import shutil
+# Set the path to your image folder
+IMAGE_FOLDER = "../../data/vasi/split/square_fragments/"
+dst_crizzling_folder = "../../data/vasi/crizzling/"
+dst_no_crizzling_folder = "../../data/vasi/no-crizzling/"
+dst_unsure_folder = "../../data/vasi/unsure/"
+
+def transformScaleKeepRatio(image, size):
+    iwidth, iheight = image.get_size()
+    scale = min(size[0] / iwidth, size[1] / iheight)
+    #scale = max(size[0] / iwidth, size[1] / iheight)
+    new_size = (round(iwidth * scale), round(iheight * scale))
+    scaled_image = pygame.transform.smoothscale(image, new_size) 
+    image_rect = scaled_image.get_rect(center = (size[0] // 2, size[1] // 2))
+    return scaled_image, image_rect
+
+def main():
+    # Initialize Pygame
+    pygame.init()
+
+    # Get screen resolution
+    screen_info = pygame.display.Info()
+    screen_width = screen_info.current_w
+    screen_height = screen_info.current_h
+
+    # Set display mode to fullscreen
+    screen = pygame.display.set_mode((screen_width, screen_height), pygame.FULLSCREEN)
+    
+    # Find the last image number in the crizzling folder
+    dst_crizzling_files = os.listdir(dst_crizzling_folder)
+    last_crizzling_image_number = max([int(file.split('.')[0]) for file in dst_crizzling_files if file.lower().endswith('.jpg')], default=0)
+
+    # Find the last image number in the no-crizzling folder
+    dst_no_crizzling_files = os.listdir(dst_no_crizzling_folder)
+    last_no_crizzling_image_number = max([int(file.split('.')[0]) for file in dst_no_crizzling_files if file.lower().endswith('.jpg')], default=0)
+
+    # Get a list of all JPEG files in the image folder
+    image_files = [f for f in os.listdir(IMAGE_FOLDER) if f.endswith(".jpg")]
+
+    # Load images
+    images = [ImageWithFileName(os.path.join(IMAGE_FOLDER, f)) for f in image_files]
+
+    # Display images
+    index = 0
+    num_images = len(images)
+    running = True
+    while index<num_images and running:
+        # Get the current image
+        current_image = images[index]
+
+        # Scale the image to fit the screen while preserving aspect ratio
+        
+        scaled_bg, bg_rect = transformScaleKeepRatio(current_image.get_image(), screen.get_size())
+
+        # Center the image on the screen
+        screen.blit(scaled_bg,bg_rect)
+        pygame.display.flip()
+
+        # Wait for key events
+        for event in pygame.event.get():
+            if event.type == pygame.QUIT:
+                running = False
+            elif event.type == pygame.KEYDOWN:
+                if event.key == pygame.K_RIGHT:
+                    last_crizzling_image_number=last_crizzling_image_number+1
+                    new_filename = f"{last_crizzling_image_number}.png"
+                    src = os.path.join(IMAGE_FOLDER, current_image.get_file_name())
+                    dst = os.path.join(dst_crizzling_folder, new_filename)
+                    shutil.copy(src, dst)
+                    print(f"Copied '{current_image.get_file_name()}' to '{new_filename}'")
+                    index = index + 1
+                elif event.key == pygame.K_LEFT:
+                    last_no_crizzling_image_number=last_no_crizzling_image_number+1
+                    new_filename = f"{last_no_crizzling_image_number}.png"
+                    src = os.path.join(IMAGE_FOLDER, current_image.get_file_name())
+                    dst = os.path.join(dst_no_crizzling_folder, new_filename)
+                    shutil.copy(src, dst)
+                    print(f"Copied '{current_image.get_file_name()}' to '{new_filename}'")
+                    index = index + 1
+                elif event.key == pygame.K_DOWN:
+                    src = os.path.join(IMAGE_FOLDER, current_image.get_file_name())
+                    dst = os.path.join(dst_unsure_folder, current_image.get_file_name())
+                    shutil.copy(src, dst)
+                    print(f"Copied '{current_image.get_file_name()}' to '{new_filename}'")
+                    index = index + 1
+                elif event.key == pygame.K_ESCAPE:
+                    running = False
+
+    # Quit Pygame
+    pygame.quit()
+
+
+class ImageWithFileName:
+    def __init__(self, file_path):
+        self.file_path = file_path
+        self.image = pygame.image.load(file_path)
+
+    def get_file_name(self):
+        return self.file_path.split('/')[-1]  # Extracting file name from the file path
+
+    def get_image(self):
+        return self.image
+
+main()

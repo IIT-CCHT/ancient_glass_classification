@@ -1,0 +1,14 @@
+OPEN
+[[Prevedere le fratture di un materiale usando informazioni strutturali]]
+Francesc Font-Clos1,4, Marco Zanchi1,4, Stefan Hiemer 2,4, Silvia Bonfanti1,3, Roberto Guerra 1, Michael Zaiser2 & Stefano Zapperi 1,2,3✉
+
+Being able to predict the failure of materials based on structural information is a fundamental issue with enormous practical and industrial relevance for the monitoring of devices and components. Thanks to recent advances in deep learning, accurate failure predictions are becoming possible even for strongly disordered solids, but the sheer number of parameters used in the process renders a physical interpretation of the results impossible. Here we address this issue and use machine learning methods to predict the failure of simulated two dimensional silica glasses from their initial undeformed structure. We then exploit Gradient- weighted Class Activation Mapping (Grad-CAM) to build attention maps associated with the predictions, and we demonstrate that these maps are amenable to physical interpretation in terms of topological defects and local potential energies. We show that our predictions can be transferred to samples with different shape or size than those used in training, as well as to experimental images. Our strategy illustrates how artificial neural networks trained with numerical simulation results can provide interpretable predictions of the behavior of experimentally measured structures.
+
+1 Center for Complexity and Biosystems, Department of Physics, University of Milan, via Celoria 16, 20133 Milan, Italy. 2 Institute of Materials Simulation, Department of Materials Science Science and Engineering, Friedrich-Alexander-University Erlangen-Nuremberg, Dr.-Mack-Str. 77, 90762 Fürth, Germany. 3 CNR - Consiglio Nazionale delle Ricerche, Istituto di Chimica della Materia Condensata e di Tecnologie per l’Energia Via R. Cozzi 53, 20125 Milan, Italy. 4These authors contributed equally: Francesc Font-Clos, Marco Zanchi, Stefan Hiemer. ✉email: stefano.zapperi@unimi.it
+NATURE COMMUNICATIONS | (2022)13:2820 | https://doi.org/10.1038/s41467-022-30530-1 | www.nature.com/naturecommunications 1
+ https://doi.org/10.1038/s41467-022-30530-1
+
+
+Predicting [[material failure]] based on [[Structural information]] is a central challenge of [[materials science]] and [[engineering]]. 
+The issue is particularly thorny in the case of [[disordered solids]] where the [[internal amorphous structure]] prevents a straightforward [[identification of isolated defects]] that could become the [[seeds for crack nucleation]]. 
+Guided by [[molecular dynamics simulations]] of [[idealized models of glasses]], it is possible to define empirical structural indicators and assess their pre- dictive value by correlation analysis1,2, but using them to make predictions on realistic disordered solids, such as silica glasses or polymer networks, is extremely challenging.

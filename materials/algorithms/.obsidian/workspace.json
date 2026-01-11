@@ -1,0 +1,204 @@
+{
+  "main": {
+    "id": "b161eaace0be24fa",
+    "type": "split",
+    "children": [
+      {
+        "id": "bac01c48da3e6248",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e2226b86d9d54459",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Google Sign-In Unity.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Google Sign-In Unity"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e122e336a6ebeb8f",
+    "type": "split",
+    "children": [
+      {
+        "id": "36402ba23d67887e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "54aa16e12da512e3",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "cc27251a23a6e84d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "aa6c88d569ed1f7b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 519.5
+  },
+  "right": {
+    "id": "9d1812dceb80ec03",
+    "type": "split",
+    "children": [
+      {
+        "id": "5c04f1c6dc9c2523",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fb6d64d51bd7609a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "u-net/mask_results.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for mask_results"
+            }
+          },
+          {
+            "id": "f2648e711cbc47ff",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "u-net/mask_results.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from mask_results"
+            }
+          },
+          {
+            "id": "0d92821a5cfa281b",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "328843e1a145608a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "u-net/mask_results.md"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of mask_results"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "e2226b86d9d54459",
+  "lastOpenFiles": [
+    "social login.md",
+    "Google Sign-In Unity.md",
+    "settings_evaluator/line_detection_results1.md",
+    "u-net cracks classifier/mask_results.md",
+    "u-net/mask_results.md",
+    "u-net/results-real-images.md",
+    "u-net/draw.py",
+    "u-net/unet_model.pth",
+    "u-net/output_masks/151.jpg",
+    "u-net/output_masks/136.jpg",
+    "u-net/output_masks/123.jpg",
+    "u-net/output_masks/121.jpg",
+    "u-net/output_masks/120.jpg",
+    "u-net/output_masks/118.jpg",
+    "u-net/output_images/123.jpg",
+    "u-net/output_images/122.jpg",
+    "u-net/output_images/119.jpg",
+    "u-net/output_images/118.jpg",
+    "settings_evaluator/mask_results.md",
+    "u-net/output_masks",
+    "u-net/output_images",
+    "data/unet-dataset/masks",
+    "data/unet-dataset/images",
+    "data/unet-dataset",
+    "line_detection/line_detection_results1.md",
+    "line_detection/line_detection_results.md",
+    "data/edges/real/binary-dataset/no-crizzling",
+    "data/output/real/binary-dataset/no-crizzling",
+    "data/edges/real/binary-dataset/crizzling",
+    "line_detection/line_detection_results_fake.md",
+    "arc_detection/output.md",
+    "bacarando.md",
+    "binary-pre-trained/pretrained-binary-classifier-fakemodel-fakedata.md",
+    "binary-pre-trained/pretrained-binary-classifier-fakedata.md",
+    "binary-pre-trained/pretrained-binary-classifier.md"
+  ]
+}

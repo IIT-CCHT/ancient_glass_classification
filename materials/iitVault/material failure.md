@@ -1,0 +1,1 @@
+[[Prevedere le fratture di un materiale usando informazioni strutturali]]
