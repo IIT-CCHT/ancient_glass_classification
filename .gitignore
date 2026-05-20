@@ -1,3 +1,14 @@
+# Claude Code
+.claude/
+
+# PyInstaller build artifacts
+Glass Provenance/dist/
+Glass Provenance/build/
+Glass Provenance/__pycache__/
+
+# Large binary files
+materials/OneDrive_1_5-19-2026.zip
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
