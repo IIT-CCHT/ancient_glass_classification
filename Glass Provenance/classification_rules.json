@@ -1,294 +1,821 @@
 {
   "Classification": {
     "colors": {
-      "Roman Sb":    "#1565C0",
-      "Roman Mn":    "#2E7D32",
+      "Roman Sb": "#1565C0",
+      "Roman Mn": "#2E7D32",
       "Roman Sb-Mn": "#6A1B9A",
       "Levantine I": "#E65100",
-      "Levantine II":"#BF360C",
-      "Egypt I":     "#F9A825",
-      "HIMT":        "#B71C1C",
-      "HIMTa":       "#880E4F",
-      "HIMTb":       "#D84315",
-      "HLIMT":       "#4E342E",
+      "Levantine II": "#BF360C",
+      "Egypt I": "#F9A825",
+      "HIMT": "#B71C1C",
+      "HIMTa": "#880E4F",
+      "HIMTb": "#D84315",
+      "HLIMT": "#4E342E",
       "Foy Group 1": "#00695C",
       "Foy Group 2": "#006064",
-      "Unknown":     "#9E9E9E"
+      "Unknown": "#9E9E9E"
     },
     "apply_order": [
-      "Egypt I", "HLIMT", "Foy Group 2", "HIMTb", "Foy Group 1",
-      "HIMTa", "HIMT", "Levantine II", "Levantine I",
-      "Roman Sb-Mn", "Roman Mn", "Roman Sb"
+      "Egypt I",
+      "HLIMT",
+      "Foy Group 2",
+      "HIMTb",
+      "Foy Group 1",
+      "HIMTa",
+      "HIMT",
+      "Levantine II",
+      "Levantine I",
+      "Roman Sb-Mn",
+      "Roman Mn",
+      "Roman Sb"
     ],
     "classifications": {
       "Egypt I": {
         "constraints": [
-          {"element": "Na2O",  "min": 16,   "max": 18},
-          {"element": "MgO",   "min": 0.8,  "max": 1.5},
-          {"element": "Al2O3", "min": 2,    "max": 3},
-          {"element": "CaO",   "min": 6,    "max": 8},
-          {"element": "Fe2O3", "min": 0.4,  "max": 0.8},
-          {"element": "MnO",   "min": 0.2,  "max": 1},
-          {"element": "TiO2",  "min": 0.06, "max": 0.12}
+          {
+            "element": "Na2O",
+            "min": 16,
+            "max": 18
+          },
+          {
+            "element": "MgO",
+            "min": 0.8,
+            "max": 1.5
+          },
+          {
+            "element": "Al2O3",
+            "min": 2,
+            "max": 3
+          },
+          {
+            "element": "CaO",
+            "min": 5.5,
+            "max": 8
+          },
+          {
+            "element": "Fe2O3",
+            "min": 0.4,
+            "max": 0.9
+          },
+          {
+            "element": "MnO",
+            "min": 0.2,
+            "max": 1
+          },
+          {
+            "element": "TiO2",
+            "min": 0.06,
+            "max": 0.12
+          }
         ]
       },
       "HLIMT": {
         "constraints": [
-          {"element": "Na2O",  "min": 16,   "max": 18},
-          {"element": "MgO",   "min": 0.8,  "max": 1.5},
-          {"element": "Al2O3", "min": 2,    "max": 3},
-          {"element": "CaO",   "min": 7,    "max": 9},
-          {"element": "Fe2O3", "min": 0.8,  "max": 1.5},
-          {"element": "MnO",   "min": 1,    "max": 2},
-          {"element": "TiO2",  "min": 0.10, "max": 0.20}
+          {
+            "element": "Na2O",
+            "min": 16,
+            "max": 18
+          },
+          {
+            "element": "MgO",
+            "min": 0.8,
+            "max": 1.5
+          },
+          {
+            "element": "Al2O3",
+            "min": 2,
+            "max": 3.5
+          },
+          {
+            "element": "CaO",
+            "min": 7,
+            "max": 9
+          },
+          {
+            "element": "Fe2O3",
+            "min": 0.8,
+            "max": 1.5
+          },
+          {
+            "element": "MnO",
+            "min": 1,
+            "max": 2
+          },
+          {
+            "element": "TiO2",
+            "min": 0.1,
+            "max": 0.2
+          }
         ]
       },
       "Foy Group 2": {
         "constraints": [
-          {"element": "Na2O",  "min": 16,   "max": 18},
-          {"element": "MgO",   "min": 0.8,  "max": 1.5},
-          {"element": "Al2O3", "min": 2,    "max": 3},
-          {"element": "CaO",   "min": 7,    "max": 8},
-          {"element": "Fe2O3", "min": 0.7,  "max": 1.2},
-          {"element": "MnO",   "min": 1,    "max": 1.5},
-          {"element": "TiO2",  "min": 0.10, "max": 0.18}
+          {
+            "element": "Na2O",
+            "min": 16,
+            "max": 19
+          },
+          {
+            "element": "MgO",
+            "min": 0.8,
+            "max": 1.5
+          },
+          {
+            "element": "Al2O3",
+            "min": 2,
+            "max": 3
+          },
+          {
+            "element": "CaO",
+            "min": 6,
+            "max": 8
+          },
+          {
+            "element": "Fe2O3",
+            "min": 0.9,
+            "max": 1.5
+          },
+          {
+            "element": "MnO",
+            "min": 1,
+            "max": 2
+          },
+          {
+            "element": "TiO2",
+            "min": 0.1,
+            "max": 0.2
+          }
         ]
       },
       "HIMTb": {
         "constraints": [
-          {"element": "Na2O",  "min": 17,   "max": 18},
-          {"element": "MgO",   "min": 0.8,  "max": 1.5},
-          {"element": "Al2O3", "min": 2,    "max": 3},
-          {"element": "CaO",   "min": 6.5,  "max": 8},
-          {"element": "Fe2O3", "min": 0.7,  "max": 1.1},
-          {"element": "MnO",   "min": 1,    "max": 1.5},
-          {"element": "TiO2",  "min": 0.10, "max": 0.18}
+          {
+            "element": "Na2O",
+            "min": 17,
+            "max": 18
+          },
+          {
+            "element": "MgO",
+            "min": 0.8,
+            "max": 1.5
+          },
+          {
+            "element": "Al2O3",
+            "min": 2,
+            "max": 3
+          },
+          {
+            "element": "CaO",
+            "min": 6.5,
+            "max": 8
+          },
+          {
+            "element": "Fe2O3",
+            "min": 0.8,
+            "max": 1.2
+          },
+          {
+            "element": "MnO",
+            "min": 1,
+            "max": 1.5
+          },
+          {
+            "element": "TiO2",
+            "min": 0.1,
+            "max": 0.18
+          }
         ]
       },
       "Foy Group 1": {
         "constraints": [
-          {"element": "Na2O",  "min": 17,   "max": 19},
-          {"element": "MgO",   "min": 0.8,  "max": 1.5},
-          {"element": "Al2O3", "min": 2,    "max": 3},
-          {"element": "CaO",   "min": 5.5,  "max": 6.5},
-          {"element": "Fe2O3", "min": 0.9,  "max": 1.5},
-          {"element": "MnO",   "min": 1,    "max": 2},
-          {"element": "TiO2",  "min": 0.12, "max": 0.25}
+          {
+            "element": "Na2O",
+            "min": 16,
+            "max": 19
+          },
+          {
+            "element": "MgO",
+            "min": 0.8,
+            "max": 1.5
+          },
+          {
+            "element": "Al2O3",
+            "min": 2,
+            "max": 3
+          },
+          {
+            "element": "CaO",
+            "min": 6,
+            "max": 8
+          },
+          {
+            "element": "Fe2O3",
+            "min": 0.4,
+            "max": 0.9
+          },
+          {
+            "element": "MnO",
+            "min": 0.5,
+            "max": 1.5
+          },
+          {
+            "element": "TiO2",
+            "min": 0.05,
+            "max": 0.12
+          }
         ]
       },
       "HIMTa": {
         "constraints": [
-          {"element": "Na2O",  "min": 17,   "max": 19},
-          {"element": "MgO",   "min": 0.8,  "max": 1.5},
-          {"element": "Al2O3", "min": 2,    "max": 3},
-          {"element": "CaO",   "min": 5,    "max": 6.5},
-          {"element": "Fe2O3", "min": 1,    "max": 1.5},
-          {"element": "MnO",   "min": 1.5,  "max": 2},
-          {"element": "TiO2",  "min": 0.15, "max": 0.25}
+          {
+            "element": "Na2O",
+            "min": 17,
+            "max": 19
+          },
+          {
+            "element": "MgO",
+            "min": 0.8,
+            "max": 1.5
+          },
+          {
+            "element": "Al2O3",
+            "min": 2,
+            "max": 3.5
+          },
+          {
+            "element": "CaO",
+            "min": 5,
+            "max": 6.5
+          },
+          {
+            "element": "Fe2O3",
+            "min": 1,
+            "max": 1.6
+          },
+          {
+            "element": "MnO",
+            "min": 1.5,
+            "max": 2
+          },
+          {
+            "element": "TiO2",
+            "min": 0.15,
+            "max": 0.25
+          }
         ]
       },
       "HIMT": {
         "constraints": [
-          {"element": "Na2O",  "min": 17,   "max": 19},
-          {"element": "MgO",   "min": 0.8,  "max": 1.5},
-          {"element": "Al2O3", "min": 2,    "max": 3},
-          {"element": "CaO",   "min": 5,    "max": 7},
-          {"element": "Fe2O3", "min": 0.7,  "max": 1.5},
-          {"element": "MnO",   "min": 1,    "max": 2},
-          {"element": "TiO2",  "min": 0.10, "max": 0.25}
+          {
+            "element": "Na2O",
+            "min": 17,
+            "max": 19
+          },
+          {
+            "element": "MgO",
+            "min": 0.8,
+            "max": 1.5
+          },
+          {
+            "element": "Al2O3",
+            "min": 2,
+            "max": 3.5
+          },
+          {
+            "element": "CaO",
+            "min": 5,
+            "max": 7
+          },
+          {
+            "element": "Fe2O3",
+            "min": 0.8,
+            "max": 1.5
+          },
+          {
+            "element": "MnO",
+            "min": 1,
+            "max": 2
+          },
+          {
+            "element": "TiO2",
+            "min": 0.1,
+            "max": 0.25
+          }
         ]
       },
       "Levantine II": {
         "constraints": [
-          {"element": "Na2O",  "min": 13,   "max": 16},
-          {"element": "MgO",   "min": 0.5,  "max": 1.5},
-          {"element": "Al2O3", "min": 3,    "max": 4.5},
-          {"element": "CaO",   "min": 8,    "max": 10},
-          {"element": "Fe2O3", "min": 0.3,  "max": 0.7},
-          {"element": "MnO",   "min": 0.1,  "max": 1},
-          {"element": "TiO2",  "min": 0.05, "max": 0.1}
+          {
+            "element": "Na2O",
+            "min": 13,
+            "max": 16
+          },
+          {
+            "element": "MgO",
+            "min": 0.5,
+            "max": 1.5
+          },
+          {
+            "element": "Al2O3",
+            "min": 3,
+            "max": 4.5
+          },
+          {
+            "element": "CaO",
+            "min": 8,
+            "max": 10
+          },
+          {
+            "element": "Fe2O3",
+            "min": 0.3,
+            "max": 0.7
+          },
+          {
+            "element": "MnO",
+            "min": 0.05,
+            "max": 1
+          },
+          {
+            "element": "TiO2",
+            "min": 0.05,
+            "max": 0.1
+          }
         ]
       },
       "Levantine I": {
         "constraints": [
-          {"element": "Na2O",  "min": 14,   "max": 16},
-          {"element": "MgO",   "min": 0.5,  "max": 1.5},
-          {"element": "Al2O3", "min": 2.5,  "max": 3.5},
-          {"element": "CaO",   "min": 8,    "max": 10},
-          {"element": "Fe2O3", "min": 0.3,  "max": 0.6},
-          {"element": "MnO",   "min": 0.05, "max": 1},
-          {"element": "TiO2",  "min": 0.04, "max": 0.08}
+          {
+            "element": "Na2O",
+            "min": 14,
+            "max": 17
+          },
+          {
+            "element": "MgO",
+            "min": 0.5,
+            "max": 1.5
+          },
+          {
+            "element": "Al2O3",
+            "min": 2.5,
+            "max": 3.5
+          },
+          {
+            "element": "CaO",
+            "min": 7.5,
+            "max": 10
+          },
+          {
+            "element": "Fe2O3",
+            "min": 0.3,
+            "max": 0.8
+          },
+          {
+            "element": "MnO",
+            "min": 0.05,
+            "max": 1
+          },
+          {
+            "element": "TiO2",
+            "min": 0.04,
+            "max": 0.08
+          }
         ]
       },
       "Roman Sb-Mn": {
         "constraints": [
-          {"element": "Na2O",  "min": 16,   "max": 18},
-          {"element": "MgO",   "min": 0,    "max": 1.5},
-          {"element": "Al2O3", "min": 1.5,  "max": 2.5},
-          {"element": "CaO",   "min": 5,    "max": 8},
-          {"element": "Fe2O3", "min": 0.3,  "max": 0.7},
-          {"element": "MnO",   "min": 0.05, "max": 100},
-          {"element": "TiO2",  "min": 0,    "max": 0.08},
-          {"element": "Sb",    "min": 0.03, "max": 1000000}
+          {
+            "element": "Na2O",
+            "min": 16,
+            "max": 19
+          },
+          {
+            "element": "MgO",
+            "min": 0,
+            "max": 1.5
+          },
+          {
+            "element": "Al2O3",
+            "min": 1.5,
+            "max": 2.5
+          },
+          {
+            "element": "CaO",
+            "min": 5,
+            "max": 8
+          },
+          {
+            "element": "Fe2O3",
+            "min": 0.3,
+            "max": 0.8
+          },
+          {
+            "element": "MnO",
+            "min": 0.1,
+            "max": 100
+          },
+          {
+            "element": "TiO2",
+            "min": 0,
+            "max": 0.08
+          },
+          {
+            "element": "Sb",
+            "min": 30,
+            "max": 1000000
+          }
         ]
       },
       "Roman Mn": {
         "constraints": [
-          {"element": "Na2O",  "min": 16,   "max": 18},
-          {"element": "MgO",   "min": 0,    "max": 1.5},
-          {"element": "Al2O3", "min": 1.5,  "max": 2.5},
-          {"element": "CaO",   "min": 5,    "max": 8},
-          {"element": "Fe2O3", "min": 0.2,  "max": 0.6},
-          {"element": "MnO",   "min": 0.05, "max": 1.5},
-          {"element": "TiO2",  "min": 0,    "max": 0.05},
-          {"element": "Sb",    "min": 0,    "max": 0.03}
+          {
+            "element": "Na2O",
+            "min": 16,
+            "max": 19
+          },
+          {
+            "element": "MgO",
+            "min": 0,
+            "max": 1.5
+          },
+          {
+            "element": "Al2O3",
+            "min": 1.5,
+            "max": 2.5
+          },
+          {
+            "element": "CaO",
+            "min": 5,
+            "max": 8
+          },
+          {
+            "element": "Fe2O3",
+            "min": 0.2,
+            "max": 0.8
+          },
+          {
+            "element": "MnO",
+            "min": 0.1,
+            "max": 1.5
+          },
+          {
+            "element": "TiO2",
+            "min": 0,
+            "max": 0.05
+          },
+          {
+            "element": "Sb",
+            "min": 0,
+            "max": 30
+          }
         ]
       },
       "Roman Sb": {
         "constraints": [
-          {"element": "Na2O",  "min": 16,   "max": 18},
-          {"element": "MgO",   "min": 0,    "max": 1.5},
-          {"element": "Al2O3", "min": 1.5,  "max": 2.5},
-          {"element": "CaO",   "min": 5,    "max": 8},
-          {"element": "Fe2O3", "min": 0.2,  "max": 0.5},
-          {"element": "MnO",   "min": 0,    "max": 0.025},
-          {"element": "TiO2",  "min": 0,    "max": 0.05},
-          {"element": "Sb",    "min": 0.3,  "max": 0.8}
+          {
+            "element": "Na2O",
+            "min": 16,
+            "max": 19
+          },
+          {
+            "element": "MgO",
+            "min": 0,
+            "max": 1.5
+          },
+          {
+            "element": "Al2O3",
+            "min": 1.5,
+            "max": 2.5
+          },
+          {
+            "element": "CaO",
+            "min": 5,
+            "max": 8
+          },
+          {
+            "element": "Fe2O3",
+            "min": 0.2,
+            "max": 0.6
+          },
+          {
+            "element": "MnO",
+            "min": 0,
+            "max": 0.1
+          },
+          {
+            "element": "TiO2",
+            "min": 0,
+            "max": 0.05
+          },
+          {
+            "element": "Sb",
+            "min": 100,
+            "max": 1000000
+          }
         ]
       }
     }
   },
-
   "Flux": {
     "colors": {
-      "Plant ash":    "#4CAF50",
-      "Natron":       "#2196F3",
+      "Plant ash": "#4CAF50",
+      "Natron": "#2196F3",
       "Mixed alkali": "#FF9800",
-      "Unknown":      "#9E9E9E"
+      "Unknown": "#9E9E9E"
     },
-    "apply_order": ["Plant ash", "Natron", "Mixed alkali"],
+    "apply_order": [
+      "Plant ash",
+      "Natron",
+      "Mixed alkali"
+    ],
     "classifications": {
       "Plant ash": {
         "constraints": [
-          {"element": "MgO", "min": 1.5,  "max": 100},
-          {"element": "K2O", "min": 1.0,  "max": 4.0}
+          {
+            "element": "MgO",
+            "min": 1.5,
+            "max": 100.0
+          },
+          {
+            "element": "K2O",
+            "min": 1.0,
+            "max": 100.0
+          }
         ]
       },
       "Natron": {
         "constraints": [
-          {"element": "MgO",  "min": 0,    "max": 1.5},
-          {"element": "K2O",  "min": 1.0,  "max": 2.5},
-          {"element": "Na2O", "min": 10.0, "max": 100}
+          {
+            "element": "MgO",
+            "min": 0,
+            "max": 1.5
+          },
+          {
+            "element": "K2O",
+            "min": 1.0,
+            "max": 2.5
+          },
+          {
+            "element": "Na2O",
+            "min": 10.0,
+            "max": 100
+          }
         ]
       },
       "Mixed alkali": {
         "constraints": [
-          {"element": "Na2O", "min": 10.0, "max": 100},
-          {"element": "K2O",  "min": 4.0,  "max": 6.0}
+          {
+            "element": "Na2O",
+            "min": 10.0,
+            "max": 100.0
+          },
+          {
+            "element": "K2O",
+            "min": 4.0,
+            "max": 100.0
+          }
         ]
       }
     }
   },
-
   "Sand Provenance": {
     "colors": {
-      "Levantine":              "#3F51B5",
+      "Levantine": "#3F51B5",
       "Syro-Palestinian coast": "#7986CB",
-      "Egypt":                  "#FF5722",
-      "Coastal":                "#00BCD4",
-      "Inland":                 "#8BC34A",
-      "Alexandria":             "#9C27B0",
-      "Apulia/Basilicata":      "#009688",
-      "Unknown":                "#9E9E9E"
+      "Egypt": "#FF5722",
+      "Coastal": "#00BCD4",
+      "Inland": "#8BC34A",
+      "Alexandria": "#9C27B0",
+      "Apulia/Basilicata": "#009688",
+      "Unknown": "#9E9E9E"
     },
     "apply_order": [
-      "Coastal", "Inland", "Apulia/Basilicata", "Alexandria",
-      "Levantine", "Syro-Palestinian coast", "Egypt"
+      "Coastal",
+      "Inland",
+      "Apulia/Basilicata",
+      "Alexandria",
+      "Levantine",
+      "Syro-Palestinian coast",
+      "Egypt"
     ],
     "classifications": {
       "Coastal": {
         "constraints": [
-          {"element": "Zr", "min": 0,   "max": 60},
-          {"element": "Sr", "min": 400, "max": 1000000}
+          {
+            "element": "Zr",
+            "min": 0,
+            "max": 60
+          },
+          {
+            "element": "Sr",
+            "min": 400,
+            "max": 1000000
+          }
         ]
       },
       "Inland": {
         "constraints": [
-          {"element": "Zr", "min": 0, "max": 150},
-          {"element": "Sr", "min": 0, "max": 200}
+          {
+            "element": "Zr",
+            "min": 0,
+            "max": 150
+          },
+          {
+            "element": "Sr",
+            "min": 0,
+            "max": 200
+          }
         ]
       },
       "Apulia/Basilicata": {
         "constraints": [
-          {"element": "Al2O3", "min": 0, "max": 2},
-          {"element": "TiO2",  "min": 0, "max": 0.10},
-          {"element": "Zr",    "min": 0, "max": 80}
+          {
+            "element": "Al2O3",
+            "min": 0,
+            "max": 2
+          },
+          {
+            "element": "TiO2",
+            "min": 0,
+            "max": 0.1
+          },
+          {
+            "element": "Zr",
+            "min": 0,
+            "max": 80
+          }
         ]
       },
       "Alexandria": {
         "constraints": [
-          {"element": "Al2O3", "min": 0, "max": 0.3},
-          {"element": "TiO2",  "min": 0, "max": 0.30},
-          {"element": "Zr",    "min": 0, "max": 20}
+          {
+            "element": "Al2O3",
+            "min": 0,
+            "max": 0.3
+          },
+          {
+            "element": "TiO2",
+            "min": 0,
+            "max": 0.3
+          },
+          {
+            "element": "Zr",
+            "min": 0,
+            "max": 20
+          }
         ]
       },
       "Levantine": {
         "constraints": [
-          {"element": "Al2O3", "min": 2,  "max": 100},
-          {"element": "TiO2",  "min": 0,  "max": 0.10},
-          {"element": "Zr",    "min": 0,  "max": 80}
+          {
+            "element": "Al2O3",
+            "min": 2,
+            "max": 100
+          },
+          {
+            "element": "TiO2",
+            "min": 0,
+            "max": 0.1
+          },
+          {
+            "element": "Zr",
+            "min": 0,
+            "max": 80
+          }
         ]
       },
       "Syro-Palestinian coast": {
         "constraints": [
-          {"element": "Al2O3", "min": 2,   "max": 100},
-          {"element": "TiO2",  "min": 0,   "max": 0.10},
-          {"element": "Zr",    "min": 0,   "max": 80},
-          {"element": "Ce/La", "min": 1.8, "max": 1.9},
-          {"element": "Sr/CaO","min": 40,  "max": 60}
+          {
+            "element": "Al2O3",
+            "min": 2,
+            "max": 100
+          },
+          {
+            "element": "TiO2",
+            "min": 0,
+            "max": 0.1
+          },
+          {
+            "element": "Zr",
+            "min": 0,
+            "max": 80
+          },
+          {
+            "element": "Ce/La",
+            "min": 1.8,
+            "max": 1.9
+          },
+          {
+            "element": "Sr/CaO",
+            "min": 40,
+            "max": 60
+          }
         ]
       },
       "Egypt": {
         "constraints": [
-          {"element": "Al2O3", "min": 2,    "max": 100},
-          {"element": "TiO2",  "min": 0.25, "max": 100},
-          {"element": "Zr",    "min": 190,  "max": 1000000}
+          {
+            "element": "Al2O3",
+            "min": 2,
+            "max": 100
+          },
+          {
+            "element": "TiO2",
+            "min": 0.25,
+            "max": 100
+          },
+          {
+            "element": "Zr",
+            "min": 190,
+            "max": 1000000
+          }
         ]
       }
     }
   },
-
   "Recycling": {
     "colors": {
-      "Egypt":     "#E6B800",
+      "Egypt": "#E6B800",
       "Palestine": "#2196F3",
       "Secondary": "#E53935",
-      "Unknown":   "#9E9E9E"
+      "Unknown": "#9E9E9E"
     },
-    "apply_order": ["Secondary", "Egypt", "Palestine"],
+    "apply_order": [
+      "Secondary",
+      "Egypt",
+      "Palestine"
+    ],
     "classifications": {
       "Secondary": {
         "constraints": [
-          {"element": "MnO", "min": 0.1, "max": 100},
-          {"element": "Sb",  "min": 30,  "max": 1000000}
+          {
+            "element": "MnO",
+            "min": 0.1,
+            "max": 100
+          },
+          {
+            "element": "Sb",
+            "min": 30,
+            "max": 1000000
+          }
         ]
       },
       "Egypt": {
         "constraints": [
-          {"element": "MnO", "min": 0,   "max": 0.1},
-          {"element": "Sb",  "min": 30,  "max": 1000000},
-          {"element": "Cu",  "min": 0,   "max": 0.01},
-          {"element": "Pb",  "min": 0,   "max": 0.01},
-          {"element": "Co",  "min": 0,   "max": 0.01}
+          {
+            "element": "MnO",
+            "min": 0,
+            "max": 0.1
+          },
+          {
+            "element": "Sb",
+            "min": 30,
+            "max": 1000000
+          },
+          {
+            "element": "Cu",
+            "min": 0,
+            "max": 0.01
+          },
+          {
+            "element": "Pb",
+            "min": 0,
+            "max": 0.01
+          },
+          {
+            "element": "Co",
+            "min": 0,
+            "max": 0.01
+          }
         ]
       },
       "Palestine": {
         "constraints": [
-          {"element": "MnO", "min": 0.1, "max": 100},
-          {"element": "Sb",  "min": 0,   "max": 30},
-          {"element": "Cu",  "min": 0,   "max": 0.01},
-          {"element": "Pb",  "min": 0,   "max": 0.01},
-          {"element": "Co",  "min": 0,   "max": 0.01}
+          {
+            "element": "MnO",
+            "min": 0.1,
+            "max": 100
+          },
+          {
+            "element": "Sb",
+            "min": 0,
+            "max": 30
+          },
+          {
+            "element": "Cu",
+            "min": 0,
+            "max": 0.01
+          },
+          {
+            "element": "Pb",
+            "min": 0,
+            "max": 0.01
+          },
+          {
+            "element": "Co",
+            "min": 0,
+            "max": 0.01
+          }
         ]
       }
     }
