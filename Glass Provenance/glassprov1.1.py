@@ -27,7 +27,11 @@ import numpy as np
 warnings.filterwarnings("ignore")
 
 import matplotlib
-matplotlib.use("TkAgg")
+# Agg, not TkAgg: figures are only ever embedded via FigureCanvasTkAgg, never
+# shown by pyplot. With TkAgg, plt.subplots() calls Win32 GetForegroundWindow and
+# crashes ("PyCapsule_New called with null pointer", matplotlib 3.9.0) whenever
+# no window has focus — e.g. switching to another app while a file loads.
+matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import matplotlib.patches as mpatches
 from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg, NavigationToolbar2Tk
@@ -3384,6 +3388,7 @@ class GlassApp(_BASE):
         self._plot_col_units = [{} for _ in range(7)]
 
         self.protocol("WM_DELETE_WINDOW", self._on_close)
+        self.report_callback_exception = self._on_tk_error
 
         self._build_header()
         self._build_drop_zone()
@@ -3391,6 +3396,25 @@ class GlassApp(_BASE):
         if HAS_DND:
             self.drop_target_register(DND_FILES)
             self.dnd_bind("<<Drop>>", self._on_drop)
+
+    def _on_tk_error(self, exc, val, tb):
+        """Tk callback errors: without a console (frozen .exe) they would be
+        silent and leave the progress overlay stuck forever. Log them next to
+        the app, drop the overlay and tell the user."""
+        import traceback
+        text = "".join(traceback.format_exception(exc, val, tb))
+        log_path = os.path.join(_APP_DIR, "glassprov_error.log")
+        try:
+            with open(log_path, "a", encoding="utf-8") as f:
+                f.write(f"--- {time.strftime('%Y-%m-%d %H:%M:%S')}  file: {self._file}\n{text}\n")
+        except OSError:
+            log_path = "(log not writable)"
+        try:
+            self._hide_progress()
+        except Exception:
+            pass
+        messagebox.showerror("Unexpected error",
+                             f"{exc.__name__}: {val}\n\nDetails written to:\n{log_path}")
 
     # ── header / drop zone ────────────────────────────────────────────────────
 
@@ -3999,7 +4023,10 @@ class GlassApp(_BASE):
         path = event.data.strip().strip("{}")
         if "\n" in path:
             path = path.split("\n")[0].strip().strip("{}")
-        self._load_file(path)
+        # Defer: loading inside the OLE drop callback keeps Explorer waiting on
+        # the drag and can stall the window mid-build.
+        self.after(50, lambda p=path: self._load_file(p))
+        return event.action
 
     def _open_dialog(self):
         path = filedialog.askopenfilename(
