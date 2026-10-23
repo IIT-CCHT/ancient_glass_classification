@@ -33,9 +33,9 @@
       "Egypt I": {
         "constraints": [
           {
-            "element": "Na2O",
-            "min": 16,
-            "max": 18
+            "element": "Na",
+            "min": 118694.0,
+            "max": 133531.0
           },
           {
             "element": "MgO",
@@ -44,13 +44,13 @@
           },
           {
             "element": "Al2O3",
-            "min": 2,
-            "max": 3
+            "min": 2.0,
+            "max": 3.0
           },
           {
             "element": "CaO",
             "min": 5.5,
-            "max": 8
+            "max": 8.0
           },
           {
             "element": "Fe2O3",
@@ -60,7 +60,7 @@
           {
             "element": "MnO",
             "min": 0.2,
-            "max": 1
+            "max": 1.0
           },
           {
             "element": "TiO2",
@@ -151,8 +151,8 @@
         "constraints": [
           {
             "element": "Na2O",
-            "min": 17,
-            "max": 18
+            "min": 17.0,
+            "max": 17.0
           },
           {
             "element": "MgO",
@@ -161,13 +161,13 @@
           },
           {
             "element": "Al2O3",
-            "min": 2,
-            "max": 3
+            "min": 2.0,
+            "max": 3.0
           },
           {
             "element": "CaO",
             "min": 6.5,
-            "max": 8
+            "max": 8.0
           },
           {
             "element": "Fe2O3",
@@ -176,7 +176,7 @@
           },
           {
             "element": "MnO",
-            "min": 1,
+            "min": 1.0,
             "max": 1.5
           },
           {
@@ -190,8 +190,8 @@
         "constraints": [
           {
             "element": "Na2O",
-            "min": 16,
-            "max": 19
+            "min": 16.0,
+            "max": 18.0
           },
           {
             "element": "MgO",
@@ -200,13 +200,13 @@
           },
           {
             "element": "Al2O3",
-            "min": 2,
-            "max": 3
+            "min": 2.0,
+            "max": 3.0
           },
           {
             "element": "CaO",
-            "min": 6,
-            "max": 8
+            "min": 6.0,
+            "max": 8.0
           },
           {
             "element": "Fe2O3",
@@ -531,9 +531,9 @@
       "Plant ash": {
         "constraints": [
           {
-            "element": "MgO",
-            "min": 1.5,
-            "max": 100.0
+            "element": "Mg",
+            "min": 9045.95,
+            "max": 603064.0
           },
           {
             "element": "K2O",
@@ -667,19 +667,19 @@
       "Levantine": {
         "constraints": [
           {
-            "element": "Al2O3",
-            "min": 2,
-            "max": 100
+            "element": "Al",
+            "min": 10584.8,
+            "max": 529241.0
           },
           {
             "element": "TiO2",
-            "min": 0,
+            "min": 0.0,
             "max": 0.1
           },
           {
             "element": "Zr",
-            "min": 0,
-            "max": 80
+            "min": 0.0,
+            "max": 80.0
           }
         ]
       },
@@ -715,19 +715,19 @@
       "Egypt": {
         "constraints": [
           {
-            "element": "Al2O3",
-            "min": 2,
-            "max": 100
+            "element": "Al",
+            "min": 10584.8,
+            "max": 529241.0
           },
           {
             "element": "TiO2",
             "min": 0.25,
-            "max": 100
+            "max": 100.0
           },
           {
             "element": "Zr",
-            "min": 190,
-            "max": 1000000
+            "min": 190.0,
+            "max": 1000000.0
           }
         ]
       }

@@ -4086,7 +4086,9 @@ class GlassApp(_BASE):
         self._results_tab = new_tab
         if idx is not None:
             self._nb.forget(old)
-            self._nb.insert(idx, new_tab, text="  Results  ")
+            # ttk rejects an insert index equal to the tab count; use "end"
+            pos = idx if idx < self._nb.index("end") else "end"
+            self._nb.insert(pos, new_tab, text="  Results  ")
             if was_current:
                 self._nb.select(new_tab)
         old.destroy()
